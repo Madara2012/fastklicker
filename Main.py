@@ -77,5 +77,7 @@ while True:
         wait = 20
     else:
         wait -=1
+    
     pygame.display.update()
     clock.tick(40)
+    ghytk
